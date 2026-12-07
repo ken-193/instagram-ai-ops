@@ -1,6 +1,6 @@
 {
   "post_id": "IG-20261123-002",
-  "status": "pending_approval",
+  "status": "rejected",
   "revision": 1,
   "history": [
     {
@@ -16,6 +16,13 @@
       "to": "pending_approval",
       "actor": "pipeline",
       "note": "rev 1 sent for review"
+    },
+    {
+      "at": "2026-12-07T14:57:11+00:00",
+      "from": "pending_approval",
+      "to": "rejected",
+      "actor": "ken-193",
+      "note": "(理由なし)"
     }
   ],
   "render_attempts": 0,
@@ -34,5 +41,6 @@
   "ig": {},
   "insights": {},
   "reel_sha256": "4628e4fede7e529d31ce71ebbbbcf477d2f3920665df03468d5e0b8d999d53a1",
-  "issue_number": 60
+  "issue_number": 60,
+  "rejected_reason": ""
 }
